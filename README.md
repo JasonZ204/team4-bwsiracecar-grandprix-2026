@@ -1,5 +1,3 @@
-README
- · MD
 # Team 4 - BWSI RACECAR 2026
  
 I spent the summer of 2026 at the MIT Beaver Works Summer Institute (BWSI), where my team of four wrote code to drive a 1/10-scale autonomous car. By the end we had swept every major award: **Grand Prix, Time Trial, and Quest Log**, becoming the first team in BWSI RACECAR history to win all three awards in one year.
